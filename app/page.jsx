@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { email, events, networks, projects } from './content';
+import { email, events, learningPath, networks, projects } from './content';
 import Icon from './icons';
 import Portrait from './portrait';
 import ProjectArt from './project-art';
@@ -117,9 +117,10 @@ export default function Home() {
           <div className="intro">
             <p className="hello">Hola, soy</p>
             <h1 id="name">Edgardo <span>Panchana.</span></h1>
-            <p className="bio">Arquitecto de software móvil y docente universitario en Ecuador. Creo apps Android con IA que funcionan sin conexión.</p>
+            <p className="focus-title">Mi camino en Google Cloud AI</p>
+            <p className="bio">Estoy aprendiendo a crear aplicaciones de IA en la nube. Comparto mis avances con ejemplos y ejercicios prácticos.</p>
             <div className="actions">
-              <a className="button primary" href="#proyectos">Ver proyectos <Icon name="down" size={20} /></a>
+              <a className="button primary" href={learningPath}>Ver mi ruta <Icon name="external" size={20} /></a>
               <SocialLinks />
             </div>
           </div>
@@ -128,7 +129,7 @@ export default function Home() {
         <Projects />
         <section className="shell block-section" id="comunidad" aria-labelledby="talks-title">
           <h2 id="talks-title">Charlas y comunidad</h2>
-          <p className="lead">Lidero el Kotlin User Group Ecuador y comparto lo que aprendo sobre desarrollo móvil e IA en talleres y conferencias en Latinoamérica.</p>
+          <p className="lead">En talleres y conferencias en Latinoamérica comparto cómo integrar IA en aplicaciones, desde agentes que generan interfaces hasta modelos que funcionan sin conexión. También lidero el Kotlin User Group Ecuador.</p>
           <ul className="events">
             {events.map(event => (
               <li key={event.name}>
@@ -146,12 +147,12 @@ export default function Home() {
           </a>
         </section>
         <section className="shell block-section about" id="especialidades" aria-labelledby="about-title">
-          <img src="/profile.jpeg" alt="Edgardo frente al público durante una presentación de Android" width="1182" height="665" loading="lazy" />
+          <img src="/profile.jpeg" alt="Edgardo frente al público durante una charla en DevFest" width="1182" height="665" loading="lazy" />
           <div>
             <h2 id="about-title">Sobre mí</h2>
-            <p>En Manta, Ecuador, combino la docencia universitaria con el desarrollo de aplicaciones en Kotlin, Jetpack Compose y Flutter. También diseño los servicios que las conectan con la nube usando NestJS, TypeScript y Supabase.</p>
-            <p>Me interesa qué puede hacer un teléfono por sí solo. Por eso experimento con Gemini Nano y Gemma para que una app pueda interpretar una foto o resumir una nota sin enviar esos datos a un servidor.</p>
-            <p>Cofundé SDK del Ecuador y el Club de IA en Manta. Entre mis proyectos también está AgromarketApp, una aplicación para gestionar reservas y entregas.</p>
+            <p>En mi recorrido por Google Cloud AI, me interesa entender qué partes de una aplicación conviene ejecutar en la nube y cuáles pueden quedarse en el dispositivo.</p>
+            <p>En VoiceFlow Diary uso Gemini a través de Firebase AI Logic para consultar fotos y notas de voz. En Control de viaje exploro cómo registrar gastos con Gemini Nano sin enviar los recibos a un servidor.</p>
+            <p>Mi experiencia como desarrollador Android con Kotlin y Jetpack Compose me ayuda a conectar ambos enfoques. Cofundé SDK del Ecuador y el Club de IA en Manta.</p>
           </div>
         </section>
         <section className="shell contact" id="contacto" aria-labelledby="contact-title">

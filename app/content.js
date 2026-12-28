@@ -1,4 +1,5 @@
 export const email = 'edgardo.panchana@icloud.com';
+export const learningPath = 'https://epanchanaf.github.io/cloud-ai-desde-cero/';
 export const networks = {
   GitHub: 'https://github.com/epanchanaf',
   LinkedIn: 'https://www.linkedin.com/in/edgardopanchana/',
@@ -7,18 +8,25 @@ export const networks = {
 
 export const projects = [
   {
-    name: 'TinyPrice',
-    art: 'shopping',
-    description: 'Compara precios, costos de envío y disponibilidad en varias tiendas desde una app Android.',
-    tools: ['Kotlin', 'TinyFish', 'Supabase'],
-    url: 'https://github.com/epanchanaf/IATinyFish',
+    name: 'Cloud AI desde cero',
+    art: 'cloud',
+    description: 'Mi ruta personal de aprendizaje. Empiezo por los fundamentos de la nube y comparo dónde alojar datos y servicios con ejemplos prácticos.',
+    tools: ['Google Cloud', 'Infraestructura'],
+    url: learningPath,
   },
   {
     name: 'VoiceFlow Diary',
     art: 'diary',
     description: 'Un diario para guardar fotos y notas de voz. Puedes preguntarle a Gemini por tus recuerdos y escuchar sus respuestas.',
-    tools: ['Jetpack Compose', 'Firebase AI Logic'],
+    tools: ['Gemini', 'Firebase AI Logic'],
     url: 'https://github.com/epanchanaf/diario-firebase-ailogic',
+  },
+  {
+    name: 'TinyPrice',
+    art: 'shopping',
+    description: 'Un agente de IA consulta tiendas en línea para comparar precios, costos de envío y disponibilidad de productos.',
+    tools: ['TinyFish', 'Supabase', 'Kotlin'],
+    url: 'https://github.com/epanchanaf/IATinyFish',
   },
   {
     name: 'Control de viaje',

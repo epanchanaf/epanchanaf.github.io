@@ -2,8 +2,8 @@ import './globals.css';
 
 export const metadata = {
   metadataBase: new URL('https://epanchanaf.github.io'),
-  title: 'Edgardo Panchana | Desarrollo móvil e IA',
-  description: 'Arquitecto de software móvil y docente en Ecuador. Proyectos Android, IA en el dispositivo, charlas y talleres en Latinoamérica.',
+  title: 'Edgardo Panchana | Mi camino en Google Cloud AI',
+  description: 'Comparto mi ruta de aprendizaje en Google Cloud AI, proyectos con Gemini y mi experiencia como desarrollador Android en Ecuador.',
   openGraph: {
     type: 'profile',
     locale: 'es_EC',
